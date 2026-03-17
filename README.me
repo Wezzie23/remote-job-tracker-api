@@ -1,0 +1,28 @@
+# Remote Job Tracker API
+
+A Python FastAPI project that tracks remote job opportunities and exposes them through a REST API.
+
+## Features
+- Add job listings
+- View all jobs
+- Filter jobs by title
+- Filter jobs by location
+- SQLite database integration
+- Interactive API docs with Swagger
+
+## Tech Stack
+- Python
+- FastAPI
+- SQLAlchemy
+- SQLite
+- Uvicorn
+
+## Run Locally
+
+```bash
+git clone <your-repo-url>
+cd remote-job-tracker-api
+python -m venv venv
+venv\Scripts\activate   # Windows
+pip install -r requirements.txt
+uvicorn app.main:app --reload

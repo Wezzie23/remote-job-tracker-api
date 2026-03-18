@@ -26,3 +26,10 @@ python -m venv venv
 venv\Scripts\activate   # Windows
 pip install -r requirements.txt
 uvicorn app.main:app --reload
+
+## Bulk Load Jobs
+
+Seed the database with sample jobs:
+
+```bash
+python scripts/load_jobs.py

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Junior Python Developer",
+    "company": "RemoteTech Inc",
+    "location": "Remote",
+    "job_type": "Full-Time",
+    "url": "https://example.com/job1"
+  },
+  {
+    "title": "IT Support Engineer",
+    "company": "CloudDesk",
+    "location": "UK Remote",
+    "job_type": "Contract",
+    "url": "https://example.com/job2"
+  },
+  {
+    "title": "SOC Analyst",
+    "company": "SecureOps",
+    "location": "Global Remote",
+    "job_type": "Full-Time",
+    "url": "https://example.com/job3"
+  },
+  {
+    "title": "Backend Developer",
+    "company": "StackFlow",
+    "location": "Europe Remote",
+    "job_type": "Full-Time",
+    "url": "https://example.com/job4"
+  }
+]

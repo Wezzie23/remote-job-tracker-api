@@ -2,6 +2,10 @@ from sqlalchemy.orm import Session
 from . import models, schemas
 
 def create_job(db: Session, job: schemas.JobCreate):
+    existing_job = db.query(models.Job).filter(models.Job.url == job.url).first()
+    if existing_job:
+        return existing_job, False
+
     db_job = models.Job(
         title=job.title,
         company=job.company,
@@ -12,7 +16,7 @@ def create_job(db: Session, job: schemas.JobCreate):
     db.add(db_job)
     db.commit()
     db.refresh(db_job)
-    return db_job
+    return db_job, True
 
 def get_jobs(db: Session):
     return db.query(models.Job).all()

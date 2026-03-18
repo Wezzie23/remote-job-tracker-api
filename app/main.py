@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Depends, Query
 from sqlalchemy.orm import Session
 from .database import SessionLocal, engine, Base
-from . import models, schemas, crud
+from . import schemas, crud
 
 Base.metadata.create_all(bind=engine)
 
@@ -20,7 +20,8 @@ def read_root():
 
 @app.post("/jobs", response_model=schemas.JobResponse)
 def create_job(job: schemas.JobCreate, db: Session = Depends(get_db)):
-    return crud.create_job(db=db, job=job)
+    saved_job, _ = crud.create_job(db=db, job=job)
+    return saved_job
 
 @app.get("/jobs", response_model=list[schemas.JobResponse])
 def read_jobs(
